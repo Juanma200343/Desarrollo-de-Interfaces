@@ -35,6 +35,11 @@ tarea3 = TarjetaTarea(
     estado="En progreso"
 )
 
+tarjeta = TarjetaTarea(
+    "Estudiar Python",
+    "Repasar las clases y los objetos"
+)
+
 
 
 # Añadir las tarjetas a la ventana
